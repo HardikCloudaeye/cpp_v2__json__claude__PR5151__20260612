@@ -24,21 +24,11 @@ json data = json::parse(f);
 ```
 
 ## Modules do not export macros
-It should be noted that as modules do not export macros, the `nlohmann.json` module will not export any macros.
+It should be noted that as modules do not export macros, the `nlohmann.json` module will not export any macros, but rather only the following symbols:
 
-## Exported symbols
-Only the following symbols are exported from `nlohmann.json`:
 - `nlohmann::adl_serializer`
 - `nlohmann::basic_json`
 - `nlohmann::json`
 - `nlohmann::json_pointer`
-- `nlohmann::ordered_json`
 - `nlohmann::ordered_map`
-- `nlohmann::to_string`
-- `nlohmann::literals::json_literals::operator""_json`
-- `nlohmann::literals::json_literals::operator""_json_pointer`
-
-The following specialisations of `std` symbols are also exported:
-- `std::hash`
-- `std::less`
-- `std::swap`
+- `nlohmann::ordered_json`
